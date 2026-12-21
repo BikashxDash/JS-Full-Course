@@ -30,4 +30,24 @@ const myFunction = function() {
     console.log("Hello World");
 }
 
-console.log(typeof bigNumber);
+// console.log(typeof bigNumber);
+
+
+// #################################
+
+// Stack (primitive types), Heap (reference types)
+
+let myYouTubename = "Bikash YT"
+
+let anotherName = myYouTubename
+anotherName = "Coffee with Bikash"
+
+// console.log(anotherName);
+// console.log(myYouTubename);
+
+let userOne = { name: "Bikash", age: 22 }
+let userTwo = userOne
+userTwo.age = 23
+
+console.log(userOne.age);
+console.log(userTwo.age);
